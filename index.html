@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ishan & Chapa Wedding</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin:0;
+      font-family: Arial;
+      text-align:center;
+      background: linear-gradient(to bottom, #fff0f5, #ffffff);
+    }
+
+    .container {
+      padding: 40px 20px;
+    }
+
+    h1 { font-size: 40px; color:#d63384; }
+    h2 { color:#444; }
+
+    .card {
+      background:white;
+      margin:20px auto;
+      padding:20px;
+      border-radius:15px;
+      max-width:400px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    button {
+      background:#d63384;
+      color:white;
+      border:none;
+      padding:15px 25px;
+      border-radius:30px;
+      font-size:16px;
+      cursor:pointer;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h2 id="guest">Dear Guest</h2>
+
+  <h1>Ishan ❤️ Chapa</h1>
+  <p>We are getting married!</p>
+
+  <div class="card">
+    <h2>Wedding Details</h2>
+    <p><b>Date:</b> 04 June 2026</p>
+    <p><b>Venue:</b> Hotel Lavenra, Bandarawela</p>
+  </div>
+
+  <div class="card">
+    <h2>Schedule</h2>
+    <p>Ceremony Open – 9:20 AM</p>
+    <p>Poruwa – 10:20 AM</p>
+    <p>Lunch – 12:30 PM</p>
+  </div>
+
+  <div class="card">
+    <h2>RSVP</h2>
+    <button onclick="window.location.href='PASTE_YOUR_GOOGLE_FORM_LINK'">
+      Confirm Attendance
+    </button>
+  </div>
+
+</div>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const name = params.get("name");
+
+  if(name){
+    document.getElementById("guest").innerText = "Dear " + name;
+  }
+</script>
+
+</body>
+</html>https://docs.google.com/forms/d/e/1FAIpQLScq3Rn2Dq7fczs9zrtqp80J-7nan9gJ4yHxOvNpf49j9lypjQ/viewform?usp=header
